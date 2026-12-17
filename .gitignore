@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pkl
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+parts/
+logs/
+*.log
+.env
+outputs/
+third_party/
+data/benchmarks/
+# original datasets and generated files are not part of the repository
+data/corpus/
+data/sources/*
+!data/sources/reddit_kept_ids.csv
