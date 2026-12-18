@@ -1,6 +1,6 @@
 # RepairDetox
 
-Code for **"RepairDetox: A Multi-Agent Post-Refinement Framework with Iterative Feedback for Detoxification"**
+Code for **"RepairDetox: A Multi-Agent Iterative Refinement Framework with Critic Feedback for Text Detoxification"**
 (Rajesh Kanna M R, Shalini Dangi, Bhavesh Agrawal, Ranveer Singh, Nagendra Kumar; under review).
 
 > **Content warning:** the data and examples contain offensive language.
