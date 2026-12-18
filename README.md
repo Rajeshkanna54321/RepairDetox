@@ -198,7 +198,7 @@ inputs remain under the terms of their original datasets (Jigsaw, Davidson et al
 
 ```bibtex
 @misc{kanna2026repairdetox,
-  title  = {RepairDetox: A Multi-Agent Post-Refinement Framework with Iterative Feedback for Detoxification},
+  title  = {RepairDetox: A Multi-Agent Iterative Refinement Framework with Critic Feedback for Text Detoxification},
   author = {Rajesh Kanna M R and Shalini Dangi and Bhavesh Agrawal and Ranveer Singh and Nagendra Kumar},
   year   = {2026},
   note   = {Under review},
